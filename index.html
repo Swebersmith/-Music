@@ -1,0 +1,48 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>声屿Music 隐私政策</title>
+  <meta name="description" content="声屿Music 的隐私政策、数据处理和用户权利说明。">
+  <style>
+    :root { color-scheme: light dark; --bg: #edf2ed; --paper: #fff; --ink: #18241c; --muted: #43544a;
+      --line: #d4dfd6; --tint: #eaf4ed; --accent: #17613e; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #101813; --paper: #18231b; --ink: #edf6ee; --muted: #c1d1c4; --line: #3b4f40;
+        --tint: #23392a; --accent: #a9efad; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: var(--ink); background: var(--bg); font: 1rem/1.75 system-ui,
+      "PingFang SC", "Microsoft YaHei", sans-serif; }
+    main { max-width: 57rem; margin: clamp(0px, 5vw, 3rem) auto; padding: clamp(1.1rem, 5vw, 3.5rem);
+      border-radius: clamp(0px, 3vw, 1.25rem); background: var(--paper); }
+    h1 { font-size: clamp(1.65rem, 4.8vw, 2.55rem); line-height: 1.22; margin: 0 0 1.25rem; }
+    h2 { margin: 2rem 0 .65rem; font-size: 1.3rem; line-height: 1.4; }
+    p, ul, table { margin: 0 0 1rem; }
+    li + li { margin-top: .55rem; }
+    a { color: var(--accent); text-underline-offset: .2em; overflow-wrap: anywhere; }
+    blockquote { margin: 0 0 1.25rem; padding: .65rem 1rem; border-inline-start: 3px solid var(--accent);
+      background: var(--tint); color: var(--muted); }
+    blockquote p { margin: 0; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { padding: .65rem; border: 1px solid var(--line); vertical-align: top; text-align: start; }
+    th { background: var(--tint); }
+    td:first-child { min-width: 5rem; }
+    @media (max-width: 32rem) {
+      main { margin: 0; border-radius: 0; }
+      th, td { padding: .5rem; font-size: .9rem; }
+      td:first-child { min-width: 3.8rem; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    {% capture privacy_policy %}{% include_relative PRIVACY.md %}{% endcapture %}
+    {{ privacy_policy | markdownify }}
+  </main>
+</body>
+</html>
